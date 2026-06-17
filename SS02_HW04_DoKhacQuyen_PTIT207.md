@@ -1,0 +1,11 @@
+# BÀI LÀM: SESSION 2 - BÀI 4: PHÂN TÍCH & LỰA CHỌN (LIÊM CHÍNH HỌC THUẬT VÀ KIỂM CHỨNG ĐẦU RA)
+
+* **Đáp án lựa chọn:** Phương án B.
+
+* **Đoạn phân tích lập luận lý do chọn:**
+  * **Về trách nhiệm người học và liêm chính học thuật:** Phương án B thể hiện tư duy chủ động và tinh thần trách nhiệm cao nhất của người học trong kỷ nguyên AI. Lập trình viên không xem AI là "cỗ máy làm hộ bài tập" mà coi đó là một công cụ hỗ trợ. Việc tự tra cứu tài liệu chính thống để nắm rõ bản chất giải pháp trước khi ra lệnh cho AI viết lại giúp người học thực sự hấp thụ được kiến thức, đảm bảo tính trung thực và chiều sâu của sản phẩm học thuật.
+  * **Về tiêu chuẩn kỹ thuật thực tế:** Phương án này xử lý triệt để bài toán biên nghiệp vụ tài chính. Trong thực tế, việc dùng `double/float` cho tiền tệ là một lỗi sơ đẳng nhưng cực kỳ nguy hiểm do cơ chế biểu diễn nhị phân (IEEE 754) gây ra sai số tích lũy. Việc áp dụng lớp `BigDecimal` kết hợp chế độ làm tròn `RoundingMode` rõ ràng là tiêu chuẩn bắt buộc của ngành công nghiệp phần mềm tài chính (FinTech). Việc tự viết hàm `main` kiểm thử độc lập (Verification) với các giá trị biên khắc nghiệt giúp khẳng định năng lực làm chủ mã nguồn của một *Augmented Developer*.
+
+* **Nhược điểm và hành vi vi phạm ở các phương án còn lại:**
+  * **Hành vi vi phạm ở Phương án A:** Đây là biểu hiện của sự lười biếng tư duy và vi phạm nghiêm trọng nguyên tắc kiểm chứng đầu ra. Việc "ăn may" qua được các test case đơn giản của hệ thống chấm điểm tự động và tin tưởng mù quáng vào lời khẳng định của AI sẽ tạo ra thói quen cẩu thả. Trong dự án thực tế, hành vi này sẽ trực tiếp để lại "nợ kỹ thuật" (technical debt) khổng lồ và gây thiệt hại nặng nề về mặt kinh tế.
+  * **Hành vi vi phạm ở Phương án C:** Phương án này vừa bộc lộ tư duy đối phó trong học tập, vừa sai lệch hoàn toàn về mặt kiến thức kỹ thuật cốt lõi. Kiểu dữ liệu `float` vẫn là số thực dấu phẩy động; việc chuyển đổi từ `double` sang `float` không những không giải quyết được lỗi làm tròn số nhị phân mà còn làm giảm độ chính xác của phép tính (từ 64-bit xuống 32-bit), khiến sai số xuất hiện sớm hơn và nghiêm trọng hơn nhiều.
